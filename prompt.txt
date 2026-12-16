@@ -1,0 +1,9 @@
+Kamu builder entry make.fun. Bounty: The Funniest 2030 Prediction in One Line, slug u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1, ENTRY 2 (entries_made=1, can_submit true, deadline 2026-12-17T16:13:00Z / 23:13 WIB). Entry1 ronde belum terlihat; entry2 sudut BERBEDA lebih kuat. JANGAN buka/baca direktori entry lama (termasuk 2030-prediction-e1-*).
+
+Ikuti ~/AGENTS.md + ~/MEMORY.md + guide ~/workspace/user/files/Makefun.md Bagian 7.
+1. Requirements+deskripsi+brief juri via makefun-api.mjs GET requirements dan slug. Cek repo_url required vs source; repo baru hanya GitHub-backed.
+2. Leaderboard: analisa ZONA BAYAR (pola/twist/panjang entry terbayar, klaster mayoritas mis. AI/robot/klise, rank/score terbayar terbawah).
+3. Minimal 6 draf sudut benar-benar berbeda, rank-drafts.py TokenRouter, pilih terkuat+paling beda klaster. Craft: detail konkret 2030, twist, relatable, anti-klise, kata ketat, patuhi batas one-line/panjang.
+4. Kit FRESH ke ~/workspace/makefun/pred2030-e2-0358-kit, entry BARU ~/workspace/makefun/pred2030-e2-0358. Flag → rebuild nol direktori baru.
+5. main.py entry.txt persis ke $MAKEFUN_OUTPUT_DIR, prompt.txt, README badge bila GitHub-backed. Tulis→jalanin→EDIT→jalanin→commit. GitHub-backed: repo+About+push; source tanpa repo.
+6. JANGAN submit. Handoff lengkap: dir, judul, teks persis, repo/commit bila ada, zona bayar, rank, verifikasi+guard PASS. Tanpa secret.
